@@ -1,0 +1,11 @@
+body{
+    background: #e3048d;
+background: linear-gradient(90deg, rgba(46, 217, 183, 1) 0%, rgba(37, 232, 216, 1) 44%, rgba(250, 17, 138, 1) 69%, rgba(255, 0, 144, 1) 100%);
+}
+h1{
+    background-color: rgb(212, 13, 125);
+    font-size: 25px;
+}
+label{
+    background-color: rgb(219, 15, 124);
+}

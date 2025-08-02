@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Verificar número positivo o negativo</title>
+
+    <link rel="stylesheet" href="estilos.css"
+</head>
+<body>
+
+  <h1>Verificador de números</h1>
+
+  <label for="numero">Ingrese un número:</label>
+  <input type="number" id="numero" name="numero">
+
+  <button onclick="verificarNumero()">Verificar</button>
+
+  <p id="resultado"></p>
+  
+    <script>
+    function verificarNumero() {
+      const numero = document.getElementById("numero").value;
+      const resultadoElemento = document.getElementById("resultado");
+
+      if (numero > 0) {
+        resultadoElemento.textContent = "El número es positivo.";
+      } else if (numero < 0) {
+        resultadoElemento.textContent = "El número es negativo.";
+      } else if (numero == 0) {
+          resultadoElemento.textContent = "El número es cero."
+      } else {
+        resultadoElemento.textContent = "Por favor, ingrese un número válido.";
+      }
+    }
+  </script>
+
+</body>
+</html>
